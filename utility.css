@@ -1,0 +1,40 @@
+.bg-gray {
+  background-color: #f0f0f6;
+}
+
+.desc {
+  width: 654px;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.desc h2 {
+  margin-bottom: 12px;
+}
+
+.desc p {
+  color: #767676;
+}
+
+.btn {
+  width: fit-content;
+  padding: 17px 16px;
+  background-color: #ffb400;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+  .desc {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 3px;
+  }
+
+  .btn {
+    padding: 12px 25px;
+  }
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="utility.css">
+    <link rel="stylesheet" href="styles.css" />
+  <title>Document</title>
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">
+        <img src="/images/Logo.png" alt="" />
+      </div>
+      <div class="nav-toggler"><i class="fa-solid fa-bars"></i></div>
+      <div class="nav-items nav-open">
+        <div class="nav-item" id="home-item">Home</div>
+        <div class="nav-item">Skills</div>
+        <div class="nav-item">Education</div>
+        <div class="nav-item">Projects</div>
+        <div class="nav-item">Recommendations</div>
+        <div class="nav-item">Contact</div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="/images//hero-background.svg" alt="">
+    </div>
+    <div class="hero-content">
+      <h1>I'm Rayan Adlrdard <span>Front-end</span> Developer</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius recusandae voluptas ipsam at tenetur similique
+        obcaecati incidunt mollitia non.</p>
+      <button class="hire-btn">Hire Me <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </section>
+
+  <section class="project-section bg-gray">
+    <div class="project-container">
+      <div class="desc">
+        <h2>Projects</h2>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim
+          velit mollit. lorem ipsum</p>
+      </div>
+      <div class="project-cards">
+      </div>
+    </div>
+  </section>
+
+  <section class="review-section bg-gray">
+    <div class="review-container">
+      <div class="desc">
+        <h2>Recommendations</h2>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim
+          velit mollit. lorem ipsum</p>
+      </div>
+      <div id="review-cards" class="swiper">
+        <div class="recommendation-cards swiper-wrapper">
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section bg-gray">
+    <div class="contact">
+      <div class="information-form">
+        <h2>Leave ME your info</h2>
+        <div class="form">
+          <div class="input-group">
+            <h4 class="label">
+              Your Full Name ( Required)
+            </h4>
+            <div class="input"></div>
+          </div>
+          <div class="input-group">
+            <h4 class="label">
+              Your Email ( Required)
+            </h4>
+            <div class="input"></div>
+          </div>
+          <div class="input-group">
+            <h4 class="label">
+              Subject
+            </h4>
+            <div class="input"></div>
+          </div>
+          <div class="input-group">
+            <h4 class="label">
+              Your Message
+            </h4>
+            <div class="input textarea"></div>
+          </div>
+          <button class="btn send-btn">Send Message</button>
+        </div>
+      </div>
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <div class="info-boxes">
+          <div class="info-box">
+            <div class="icon-container">
+              <span class="icon">
+                <img src="/images/location.svg" alt="location icon">
+              </span>
+            </div>
+            <div class="info-content">
+              <h4>Country:</h4>
+              <p>Bangladesh</p>
+            </div>
+            <div class="info-content">
+              <h4>City:</h4>
+              <p>Dhaka</p>
+            </div>
+            <div class="info-content">
+              <h4>Streat:</h4>
+              <p>35 vhatara, Badda</p>
+            </div>
+          </div>
+          <div class="info-box">
+            <div class="icon-container">
+              <span class="icon">
+                <img src="/images/location.svg" alt="location icon">
+              </span>
+            </div>
+            <div class="info-content">
+              <h4>Email:</h4>
+              <p>youremail@gmail.com</p>
+            </div>
+            <div class="info-content">
+              <h4>Skype:</h4>
+              <p>@yourusername</p>
+            </div>
+            <div class="info-content">
+              <h4>Telegram:</h4>
+              <p>@yourusername</p>
+            </div>
+          </div>
+          <div class="info-box">
+            <div class="icon-container">
+              <span class="icon">
+                <img src="/images/location.svg" alt="location icon">
+              </span>
+            </div>
+            <div class="info-content">
+              <h4>Support services:</h4>
+              <p>15369</p>
+            </div>
+            <div class="info-content">
+              <h4>Office:</h4>
+              <p>+58 (021)356 587 235</p>
+            </div>
+            <div class="info-content">
+              <h4>Personal:</h4>
+              <p>+58 (021)356 587 235</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+  </section>
+
+  <footer class="bg-gray">
+    <div class="footer-wrapper">
+      <div class="footer-icons">
+        <img src="/images/footer-icon1.png" alt="">
+        <img src="/images/footer-icon2.png" alt="">
+        <img src="/images/footer-icon3.png" alt="">
+        <img src="/images/footer-icon4.png" alt="">
+      </div>
+      <div class="footer-links-container">
+        <div class="footer-logo">
+          <img src="/images/Logo.png" alt="">
+        </div>
+        <div class="footer-links">
+          <div class="footer-logos">
+            <ul class="nav-links">
+              <li class="logo">
+                <img src="/images/upwork.jpg" alt="">
+                <p>4.5/5 rating on Lorem </p>
+              </li>
+              <li class="logo">
+                <img src="/images/dribble.jpg" alt="">
+                <p>9/10 rating on Ipsum</p>
+              </li>
+              <li class="logo">
+                <img src="/images/fiverr.jpg" alt="">
+                <p>4.5/5 Rating on dorel</p>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-text-links">
+            <h2 class="footer-heading">Quick Links</h2>
+            <ul class="nav-links">
+              <li>Home</li>
+              <li>Skills</li>
+              <li>Education</li>
+              <li>Projects</li>
+              <li>Recommendations</li>
+            </ul>
+          </div>
+          <div class="footer-text-links">
+            <h2 class="footer-heading">Portfolio</h2>
+            <ul class="nav-links">
+              <li>frontend Development</li>
+              <li>Backend Development</li>
+              <li>Website design</li>
+              <li>Machine Learning</li>
+              <li>Problem Solving & DSA</li>
+            </ul>
+          </div>
+          <div class="footer-text-links">
+            <h2 class="footer-heading">Connect</h2>
+            <ul class="nav-links">
+              <li><img src="/images/linkedin.png" alt=""></li>
+              <li><img src="/images/instagram.png" alt=""></li>
+              <li><img src="/images/facebook.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-copy-rights">
+        <p><span>&copy;</span> 2024 Copyright, All right reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="render.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
